@@ -1,3 +1,24 @@
+# MrGratitudeMC / Liuhui
+
+Building road-network tools for modern Minecraft cities.
+
+## LiuhuiInfra3D
+
+Minecraft 道路基础设施工具，支持 Paper + Fabric 1.21.11。
+
+- 50+ 预设
+- 立交
+- 大桥
+- 自定义断面
+
+## Links
+
+- Website: https://mrgratitudemc.com
+- Modrinth: https://modrinth.com/user/MrGratitudeMC
+- Support: [support@mrgratitudemc.com](mailto:support@mrgratitudemc.com)
+
+---
+
 <div align="center">
 
 # Mr. Gratitude · 恩情先生
@@ -8,7 +29,7 @@
 <p>
   <img src="https://img.shields.io/badge/已入驻-爱发电%20Afdian-946ce6?style=for-the-badge" alt="已入驻爱发电" />
   <img src="https://img.shields.io/badge/Minecraft-1.21.11+-2ea043?style=for-the-badge" alt="Minecraft 1.21.11+" />
-  <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Fabric-1f6feb?style=for-the-badge" alt="Paper & Fabric" />
+  <img src="https://img.shields.io/badge/Platform-Paper%20%7C%20Fabric-1f6feb?style=for-the-badge" alt="Paper | Fabric" />
   <img src="https://img.shields.io/badge/Runtime-Java%2021-f59e0b?style=for-the-badge" alt="Java 21" />
 </p>
 
@@ -18,7 +39,7 @@
 
 ## 关于这里 / About
 
-专注于 **Minecraft 现代都市营造与商业级服务端工程**，核心方向覆盖三维样条道路与特大桥系统、服务器资产安全防护、地图与渲染管线优化，以及面向高版本 Paper / Fabric 的原生交互工具。
+专注于 **Minecraft 现代都市营造与商业级服务端工程**，核心方向覆盖三维样条道路与特大桥系统、服务器资产安全防护、地图与渲染管线优化，以及面向高版本 Paper / Fabric 的原生交互编辑工具链。
 
 Building commercial-grade **Minecraft 1.21+ Paper & Fabric plugins/mods** focused on modern city infrastructure, real-time 2D/3D spline road & interchange engineering, server anti-theft protection, and zero-lag world tooling.
 
@@ -51,5 +72,5 @@ Building commercial-grade **Minecraft 1.21+ Paper & Fabric plugins/mods** focuse
 ---
 
 <div align="center">
-<sub>商业闭源插件源码托管于私有仓库；各插件公开说明、演示与反馈将陆续在此主页置顶发布。</sub>
+  <sub>商业闭源插件源码托管于私有仓库；各插件公开说明、演示与反馈将陆续在此主页置顶发布。</sub>
 </div>
