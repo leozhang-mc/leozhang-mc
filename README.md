@@ -15,6 +15,34 @@
 
 ---
 
+<p align="center">
+  <a href="https://modrinth.com/user/MrGratitudeMC"><img src="https://img.shields.io/badge/Modrinth-@MrGratitudeMC-0D1118?style=flat-square&logo=modrinth&logoColor=1BD96A&labelColor=131924" alt="Modrinth" /></a>
+  <a href="https://www.youtube.com/@MrGratitudeMC"><img src="https://img.shields.io/badge/YouTube-@MrGratitudeMC-0D1118?style=flat-square&logo=youtube&logoColor=FF0000&labelColor=131924" alt="YouTube" /></a>
+  <a href="https://www.tiktok.com/@mrgratitudemc"><img src="https://img.shields.io/badge/TikTok-@mrgratitudemc-0D1118?style=flat-square&logo=tiktok&logoColor=FFFFFF&labelColor=131924" alt="TikTok" /></a>
+  <a href="https://www.instagram.com/mrgratitudemc/"><img src="https://img.shields.io/badge/Instagram-@mrgratitudemc-0D1118?style=flat-square&logo=instagram&logoColor=E4405F&labelColor=131924" alt="Instagram" /></a>
+  <a href="https://www.reddit.com/user/MrGratitudeMC/"><img src="https://img.shields.io/badge/Reddit-u%2FMrGratitudeMC-0D1118?style=flat-square&logo=reddit&logoColor=FF4500&labelColor=131924" alt="Reddit" /></a>
+</p>
+
+### Official Platform Accounts
+
+| Platform | Account |
+| :--- | :--- |
+| Website | [mrgratitudemc.com](https://mrgratitudemc.com) |
+| GitHub | [@leozhang-mc](https://github.com/leozhang-mc) |
+| Modrinth | [@MrGratitudeMC](https://modrinth.com/user/MrGratitudeMC) |
+| SpigotMC | [duckduckgogogo](https://www.spigotmc.org/members/duckduckgogogo.2125120/) - [ChunkSeal](https://www.spigotmc.org/resources/chunkseal-stop-silent-world-downloading-map-theft.142034/) |
+| MineBBS | [Duck_Duck_Go](https://www.minebbs.com/members/duck-duck-go.124543/) - [ChunkSeal](https://www.minebbs.com/resources/chunkseal-paper-folia-x.19533/) |
+| Creem | [mrgratitudemc](https://www.creem.io/stores/mrgratitudemc) |
+| Discord | [discord.gg/kjgAytxygB](https://discord.gg/kjgAytxygB) |
+| Telegram | [@MrGratitudeMC](https://t.me/MrGratitudeMC) |
+| YouTube | [@MrGratitudeMC](https://www.youtube.com/@MrGratitudeMC) |
+| TikTok | [@mrgratitudemc](https://www.tiktok.com/@mrgratitudemc) |
+| Instagram | [@mrgratitudemc](https://www.instagram.com/mrgratitudemc/) |
+| Reddit | [u/MrGratitudeMC](https://www.reddit.com/user/MrGratitudeMC/) |
+| Support | [support@mrgratitudemc.com](mailto:support@mrgratitudemc.com) |
+
+---
+
 ### Flagship Software
 
 | Product | Current Line | Target Platform | Highlights & Public Access |
