@@ -32,6 +32,7 @@
 | **[SquaremapPulse](https://github.com/leozhang-mc/SquaremapPulse)** | `GPL-3.0` | [`v1.0.0`](https://github.com/leozhang-mc/SquaremapPulse/releases/tag/v1.0.0) | Unofficial zero-lag Squaremap `1.3.12` dirty-chunk refresh bridge for FAWE, AxiomPaper & Paper `1.21.11` with two-stage debounce confirmation and southern-neighbor seam fix. |
 | **[ProxyGateIP](https://github.com/leozhang-mc/ProxyGateIP)** | `MIT` | [`v1.0.0`](https://github.com/leozhang-mc/ProxyGateIP/releases/tag/v1.0.0) | Zero-dependency selective-whitelist HAProxy PROXY Protocol v1/v2 real client IP restoration for Paper `1.21.11` (Fail-Closed default `trusted_proxies: []`, rejects `0.0.0.0/0` and `::/0`). |
 | **[BedrockPace](https://github.com/leozhang-mc/BedrockPace)** | `MIT` | [`v1.2.0`](https://github.com/leozhang-mc/BedrockPace/releases/tag/v1.2.0) | Per-player Bedrock view-distance & smoothness controls for Geyser/Floodgate servers (zero Java interference), anti-grief menu clock, and zero-compile-dep reflective Cumulus forms (`en_US` + `zh_CN`). |
+| **[RoadGenBridge](https://github.com/leozhang-mc/RoadGenBridge)** | `MIT` | [`v1.2.0`](https://github.com/leozhang-mc/RoadGenBridge/releases/tag/v1.2.0) | Unofficial Paper `1.21.11` multiplayer server bridge for RoadGen (`DozenesStudio/RoadGen`) Fabric clients with WorldGuard-safe aliases (`/rgb` `/rgp`), per-player undo & protection hooks (`en_US` + `zh_CN`). |
 | **[ChunkSeal-Releases](https://github.com/leozhang-mc/ChunkSeal-Releases)** | Public Hub | [`v3.2.0`](https://github.com/leozhang-mc/ChunkSeal-Releases/releases/tag/v3.2.0) | Official public companion CLI binaries (`ChunkSeal-Forensics-CLI-3.2.0.jar`), verified `SHA256SUMS.txt` manifests, security reporting, and issue tracker. |
 
 ---
@@ -52,7 +53,7 @@
 - **`ChunkSeal v3.2.0`（已上线）**：Zero-GPL 原生 Netty 双地层抗搬运防盗图与离线溯源分析（抗 `//flip` 8 姿态盲还原 + 兼容 Axiom `.bp` 离线 CLI + `USSF` 试点护栏），免费版已上架 [SpigotMC](https://www.spigotmc.org/resources/chunkseal-stop-silent-world-downloading-map-theft.142034/) 与 [MineBBS](https://www.minebbs.com/resources/chunkseal-paper-folia-x.19533/)，商业版见 [官网](https://mrgratitudemc.com/zh/chunkseal/) 与 [Creem](https://www.creem.io/stores/mrgratitudemc)。
 - **`ChunkHelm`（流徽 AI，原 LiuhuiAI · 上架筹备中）**：纯本地自托管 BYOK 服管代理与永久 `¥0` MIT 开源 Dear ImGui `1.92.7.1` 客户端 HUD（兼顾无模组 Java 原生 Dialog 与基岩表单）。
 - **`LiuhuiInfra3D v5.5`（预发布）**：三维道路、桥梁、互通立交与隧道参数化土木引擎（`v5.6` 拆分开源 GPL-3.0 桥接后公开发售）。
-- **开源免费工具**：[`SquaremapPulse v1.0.0`](https://github.com/leozhang-mc/SquaremapPulse)（GPL-3.0）· [`ProxyGateIP v1.0.0`](https://github.com/leozhang-mc/ProxyGateIP)（MIT）· [`BedrockPace v1.2.0`](https://github.com/leozhang-mc/BedrockPace)（MIT）。
+- **开源免费工具（4/4 全公开）**：[`SquaremapPulse v1.0.0`](https://github.com/leozhang-mc/SquaremapPulse)（GPL-3.0）· [`ProxyGateIP v1.0.0`](https://github.com/leozhang-mc/ProxyGateIP)（MIT）· [`BedrockPace v1.2.0`](https://github.com/leozhang-mc/BedrockPace)（MIT）· [`RoadGenBridge v1.2.0`](https://github.com/leozhang-mc/RoadGenBridge)（MIT）。
 - **官方入口**：[官网](https://mrgratitudemc.com/zh/) · [纯技术文档](https://mrgratitudemc.com/zh/guide/) · [Discord](https://discord.gg/kjgAytxygB) · [Telegram](https://t.me/MrGratitudeMC) · 邮箱 `support@mrgratitudemc.com`
 
 ---
