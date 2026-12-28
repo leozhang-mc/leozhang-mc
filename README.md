@@ -20,4 +20,4 @@ The official GitHub home — organization profile, flagship projects and public 
 
 - **Website:** [mrgratitudemc.com](https://mrgratitudemc.com)
 - **Support:** [support@mrgratitudemc.com](mailto:support@mrgratitudemc.com)
-- **Discord:** [discord.gg/kjgAtyxygB](https://discord.gg/kjgAtyxygB)
+- **Discord:** [discord.gg/kjgAytxygB](https://discord.gg/kjgAytxygB)
